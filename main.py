@@ -30,4 +30,4 @@ async def ver_me(ctx):
         await ctx.send("No se ingresó ninguna imagen :o )")                    
 
 
-bot.run("MTMzNTI0MTYyMDc2MDU2Mzc5Mg.GFb3ot.AYcwt5WK9WEpjzknwjvESqe0MI3Y0oWD93AiRg")
+bot.run("TOKEN DISCORD")
